@@ -1,0 +1,17 @@
+{
+  "name": "google-forms-clone-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Google Forms Lite Clone - Test Task",
+  "workspaces": [
+    "shared-types",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "install-all": "npm install",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "dev": "npm run dev --workspaces"
+  }
+}
